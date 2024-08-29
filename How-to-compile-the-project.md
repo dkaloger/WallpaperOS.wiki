@@ -1,7 +1,7 @@
 See: https://youtu.be/UZX5kH72Yx4
-The arguments used are the same with an additional --icon argument using the images found in src/Icons .
-Compile only the WallpaperOS.py file and run the resulting executable .
-Note: The standalone app will not run automatically on startup ,to run on startup create a .bat file in the start-up directory ,bat file contents: `start APPLICATIONPATH` .
+Make sure you have installed all the dependencies with pip and the icons are in the same directory as the python file.
+Command:PyInstaller --onefile --noconsole -i WallpaperOS.ico --add-binary "Back.png;." --add-binary "loading.gif;."--add-binary "Lock.png;."--add-binary "Select_Image.png;."--add-binary "tray_icon.png;."--add-binary "tray_icon_light.png;."--add-binary "Unlock.png;."--add-binary "Yesterday.png;." WallpaperOS.py
+
 
 
 
